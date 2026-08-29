@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    padding:30px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    overflow:hidden;
+}
+
+.header{
+    background:linear-gradient(90deg,#7b2ff7,#2196f3);
+    color:white;
+    padding:25px;
+}
+
+.header h1{
+    font-size:36px;
+}
+
+.header p{
+    margin-top:5px;
+    font-size:18px;
+}
+
+.form{
+    padding:25px;
+}
+
+.section-title{
+    background:#eef4ff;
+    color:#0d47a1;
+    padding:12px;
+    font-size:22px;
+    font-weight:bold;
+    border-radius:6px;
+    margin:20px 0;
+}
+
+.green{
+    background:#eefcf3;
+    color:#148a48;
+}
+
+.orange{
+    background:#fff4e7;
+    color:#ef6c00;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:200px 1fr 200px 1fr;
+    gap:15px;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.row-full{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:15px;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:16px;
+}
+
+.submit{
+    width:100%;
+    padding:16px;
+    margin-top:20px;
+    border:none;
+    color:white;
+    font-size:22px;
+    border-radius:8px;
+    cursor:pointer;
+    background:linear-gradient(90deg,#1565ff,#b537f2);
+}
+
+.submit:hover{
+    opacity:0.9;
+}
+
+@media(max-width:768px){
+
+.row{
+grid-template-columns:1fr;
+}
+
+.row-full{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>🎓 Student Registration Form</h1>
+<p>Please fill in the details below carefully</p>
+</div>
+
+<div class="form">
+
+<div class="section-title">
+Student Information
+</div>
+
+<div class="row-full">
+<label>Full Name *</label>
+<input type="text" placeholder="Enter full name">
+</div>
+
+<div class="row">
+<label>Date of Birth *</label>
+<input type="date">
+
+<label>ID Number *</label>
+<input type="text" placeholder="Enter ID Number">
+</div>
+
+<div class="row">
+<label>Mobile Number *</label>
+<input type="tel" placeholder="Enter Mobile Number">
+
+<label>Email *</label>
+<input type="email" placeholder="Enter Email">
+</div>
+
+<div class="section-title green">
+Parent / Guardian Information
+</div>
+
+<div class="row-full">
+<label>Mother's Name *</label>
+<input type="text" placeholder="Enter Mother's Name">
+</div>
+
+<div class="row-full">
+<label>Mother's Mobile *</label>
+<input type="tel" placeholder="Enter Mobile Number">
+</div>
+
+<div class="row-full">
+<label>Father's Name *</label>
+<input type="text" placeholder="Enter Father's Name">
+</div>
+
+<div class="row-full">
+<label>Father's Mobile *</label>
+<input type="tel" placeholder="Enter Mobile Number">
+</div>
+
+<div class="row-full">
+<label>Contact Email *</label>
+<input type="email" placeholder="Enter Contact Email">
+</div>
+
+<div class="row-full">
+<label>Other Contact Name</label>
+<input type="text" placeholder="Enter Other Contact Name">
+</div>
+
+<div class="row-full">
+<label>Other Contact Mobile</label>
+<input type="tel" placeholder="Enter Mobile Number">
+</div>
+
+<div class="section-title orange">
+Official Use
+</div>
+
+<div class="row">
+<label>Registration Year *</label>
+
+<select>
+<option>Select Year</option>
+<option>2025</option>
+<option>2026</option>
+<option>2027</option>
+</select>
+
+<label>Level *</label>
+
+<select>
+<option>Select Level</option>
+<option>Level 1</option>
+<option>Level 2</option>
+<option>Level 3</option>
+</select>
+
+</div>
+
+<button class="submit">✈️ SUBMIT REGISTRATION</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

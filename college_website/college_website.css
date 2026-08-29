@@ -1,0 +1,92 @@
+body{
+    font-family:  monospace;
+}
+/* college website css rules*/
+.navbar_main{
+    margin-left: 50px;
+    margin-right: 50px;
+    box-shadow: 5px 5px 5px 5px rgb(237, 227, 227);
+    padding: 10px;
+}
+/*left side navbar css rules*/
+.left_side_con{
+    display: flex;
+    margin-right: auto;
+}
+.navbar_component1{
+    padding: 20px;
+}
+.college_text{
+    margin-top: 45px;
+}
+.college_name{
+    color: green;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 600;
+
+}
+.text1{
+    color: rgb(72, 238, 7);
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: 900;
+}
+.text2{
+    color: rgb(72, 238, 7);
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 400;
+
+}
+.sap{
+    color: yellow;
+    font-size: 20px;
+    font-weight: 900;
+}
+/right side css rules for navbar component1/
+.right_side_con{
+    margin-top: 70px;
+}
+.t_nacc{
+    font-size: 30px;
+    color: green;
+    font-weight: 700;
+}
+.t_faculty{
+    font-size: 24px;
+    font-weight: 500;
+    color: green;
+}
+.a_applyNow{
+    color: white;
+    font-size: 20px;
+    font-weight: 300px;
+    text-decoration: none;
+}
+.a_div{
+    height: 50px;
+ background-color: green;
+    border: 2px solid yellowgreen;
+padding: 10px;
+ border-radius: 20px;
+}
+/*navbar component css rules*/
+.navbar_con2{
+margin-left: 60px;
+}
+.nav_items{
+    list-style-type: none;
+}
+.navbar_items_component2{
+    color: green;
+    font-size: 22px;
+    font-weight: 300;
+    margin-right: 70px;
+}
+.nav_about_TGC{
+    color: green;
+    font-size: 22px;
+    font-weight: 300;
+
+}
